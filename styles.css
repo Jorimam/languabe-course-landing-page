@@ -1,0 +1,299 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.nav{
+    display: flex;
+    flex-direction: row;
+    margin: 2%;
+    margin-left: 7%;
+    margin-right: 7%;
+}
+.nav-links li{
+    font-weight: 500px;
+    padding-left: 14px;
+    padding-right: 16px;
+    font-size: 14px;
+    float: left;
+    display: inline;
+}
+.nav-links a:hover{
+    border-bottom: 2px solid tomato;
+}
+.nav-links a:active{
+    border-bottom: 2px solid tomato;
+}
+.nav-btn button{
+    background-color: transparent;
+    border: 1px solid #a5a1a1;
+    width: 150px;
+    height: 40px;
+    margin-left: 4%;
+    cursor: pointer;
+    border-radius: 5px;
+    
+}
+.nav-btn button:hover{
+    background-color: black;
+    color: white;
+    border: none;
+}
+.nav img{
+    height: 70%;
+    width: 30%;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    list-style: none;
+
+}
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: rgb(216, 213, 213);
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.dropdown-content a{
+    display: block;
+    padding: 10px;
+}
+.dropdown-content a:hover {
+    background-color: tomato;
+    opacity: 0.9;
+}
+.row1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-right: 7%;
+    margin-left: 7%;
+}
+
+.programs h1{
+    font-size: 72px;
+    line-height: 1;
+}
+.programs p{
+    font-size: 19px;
+    line-height: 2;
+    margin-top: -40px;
+    margin-right: 100px;
+}
+.programs button.freekip{
+    border: none;
+    background: none;
+    width: 60px;
+    border-bottom: 1px solid black;
+    font-size: 16px;
+    padding: .5%;
+}
+.programs button.freekip:hover{
+    border-bottom: 1px solid tomato;
+    cursor: pointer;
+}
+.programs button.call{
+    border: 1px solid black;
+    background: transparent;
+    width: 250px;
+    height: 70px;
+    border-bottom: 1px solid black;
+    font-size: 16px;
+    padding: .5%;
+    border-radius: 5px;
+}
+.programs button.call:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+.boy{
+    background-color: white;
+    
+}
+.boy img{
+    width: 100%;
+    height: auto;
+}
+.teal{
+    background-color: rgb(114, 185, 163);
+    border-radius: 50%;
+    height: 90%;
+}
+.row2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: rgb(29, 29, 29);
+    color: rgb(255, 255, 255);
+    justify-items: start;
+}
+.live-class{
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    gap:10px;
+    /* border: 1px solid whitesmoke; */
+    padding: 20px;
+    margin: 20px;
+    /* background-color: red; */
+    border: 1px solid white;
+}
+
+.icon img{
+    width: 40px;
+    height:40px;
+    padding: 25px;
+    padding-left:25px ;
+}
+.icon {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    /* background-color: red; */
+}
+
+.u-icon1, .u-icon3{
+    background-color: tomato;
+    padding:5px;
+    height: 90px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.u-icon2{
+    background-color: rgb(114, 185, 163);
+    padding:5px;
+    height: 90px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.text h3{
+    font-size: 32px;
+}
+.text p{
+    font-size: 18px;
+    padding: 20px;
+    padding-left: 0;
+    padding-top: 0;
+    line-height: 1cm;
+}
+.row3{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 20px;
+    margin-right: 60px;
+}
+.row3 button.freekip{
+    border: none;
+    background: none;
+    width: 60px;
+    border-bottom: 1px solid black;
+    font-size: 16px;
+    padding: .5%;
+}
+.row3 button.freekip:hover{
+    border-bottom: 1px solid tomato;
+    cursor: pointer;
+}
+.row3 button.call{
+    border: 1px solid black;
+    background: transparent;
+    width: 250px;
+    height: 70px;
+    border-bottom: 1px solid black;
+    font-size: 16px;
+    padding: .5%;
+    border-radius: 5px;
+}
+.row3 button.call:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+.row3 h1{
+    font-size: 40px;
+    line-height: 1;
+}
+.row3 p{
+    font-size: 19px;
+    line-height: 2;
+    margin-top: -40px;
+    margin-right: 100px;
+}
+.lady img{
+    height: 100%;
+    width: 100%;
+}
+.right{
+    padding-right: 30px;
+}
+.left{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    margin-left: 70px;
+}
+.pnb{
+    padding-top: 20px;
+}
+.row4{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    color: white;
+}
+.row4 h1{
+    font-size: 48px;
+}
+.row4 p{
+    font-size: 18px;
+    word-spacing: 5px;
+    padding-right: 15px;
+}
+.certified{
+    background-color: rgb(41, 167, 127);
+}
+.duis{
+    padding: 40px;
+    margin-left: 50px;
+}
+.students{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-left: 90px;
+    border-top: 3px solid white;
+    margin-right: 80px;
+}
+.students h3{
+    font-size: 50px;
+}
+.choose{
+    background-color: rgb(248, 101, 75);
+}
+/* .chose{
+    padding-bottom: 0;
+} */
+.choose{
+    display: grid;
+    grid-template-rows: 25% 75%;
+    padding: 40px;
+}
+.choose ul{
+    list-style-type: '\2713';
+}
+.choose li{
+    padding: 5px;
+}
+.row4 button.call{
+    border: 1px solid white;
+    background: transparent;
+    width: 250px;
+    height: 70px;
+    font-size: 16px;
+    padding: .5%;
+    border-radius: 5px;
+    color: white;
+}
+.row4 button.call:hover{
+    cursor: pointer;
+    background-color:white ;
+    color: rgb(248, 101, 75);
+}
